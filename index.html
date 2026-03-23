@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <h1>Bruno Saito
+        </h1>
+        <!--cria a ligação entre os items e a seção associada-->
+        <nav> 
+            <a href="#Sobre">Sobre</a>
+            <a href="#formacao">Formação</a>
+            <a href="#Portifólio">Portifólio</a>
+            <a href="#Contato">Contato</a>
+
+
+        </nav>
+    </header>
+    <section id="Sobre">
+        <h2>Sobre mim</h2>
+        <p>Meu nome é Bruno Saito sou estudante de Engenharia de Software com foco em programação e desenvolvimento de soluções tecnológicas. Tenho experiência com Python e gosto de criar projetos que me desafiem a aprender mais sobre desenvolvimento de software. Estou sempre buscando evoluir minhas habilidades técnicas e contribuir em projetos que gerem impacto.
+
+</p>
+
+    </section>
+    <!--cria uma seção-->
+    <section id="formacao">
+        <h2>Formação</h2>
+        <p>
+        Bacharelado em Engenharia de Software
+        Uninter <br>
+        2025 - Atual <br>
+
+        Curso focado em desenvolvimento de software, algoritmos, estruturas de dados e boas práticas de programação.
+        </p><br>
+        <p>
+        Idiomas <br>
+        Português e Inglês fluente <br>
+        Japonês nível N3
+        </p><br>
+        <p>
+        Cursos Complementares<br>
+        The Complete Python Bootcamp From Zero to Hero in Python - Udemy
+        </p>
+
+    </section>
+    <section id="Portifólio">
+        <h2>Portifólio</h2>
+        <div class="Portifólio">
+            <h3>Uno no console</h3>
+            <p>
+            Implementação do jogo de cartas UNO executado no terminal utilizando Python. O jogo permite que um jogador humano jogue contra dois jogadores controlados por IA. O sistema gerencia turnos, valida jogadas, compra de cartas e as regras básicas do jogo.
+
+            Este projeto foi desenvolvido para praticar lógica de programação, manipulação de listas e criação de sistemas simples de tomada de decisão para os jogadores controlados pelo computador.
+            <br>
+            Tecnologias: Python                
+            </p>
+            <a href="https://github.com/kepimo/Uno-Console">Github</a>
+        </div>
+
+        <div class="Portifólio">
+            <h3>Bot de Enquetes para Discord</h3>
+            <p>
+            Bot desenvolvido em Python utilizando a biblioteca discord.py que permite criar enquetes em servidores do Discord. O bot gera automaticamente uma votação onde os usuários podem escolher entre diferentes opções, suportando até 49 itens em uma única enquete.
+
+            O projeto foi desenvolvido para aprender sobre integração com APIs, automação e criação de bots para plataformas online.
+            <br>
+            Tecnologias: Python, discord.py
+            </p>
+            <a href="https://github.com/kepimo/Bot-Enquete">Github</a>
+        </div>
+
+    </section>
+    <section id="Contato">
+        <h2>Contato</h2>
+        <form id="contactform">
+            <input type="text" id="nome" placeholder="Nome" >
+            <input type="text" id="email" placeholder="Email" >
+            <textarea id="mensagem" placeholder="Mensagem" ></textarea>
+
+            <button id="enviar">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Contatos<br>
+        Email: elecompadrante@gmail.com
+        </p>
+        <a href="https://github.com/kepimo">Github</a>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
